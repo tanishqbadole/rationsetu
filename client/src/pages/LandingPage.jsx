@@ -150,6 +150,7 @@ function LandingPage() {
                 </div>
               </div>
             </div>
+          </div>
         </section>
 
         <section className="rounded-[2rem] border border-emerald-100 bg-white/90 p-6 shadow-sm sm:p-8">

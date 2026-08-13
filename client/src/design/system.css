@@ -129,7 +129,7 @@
   }
 
   .ds-skeleton-card {
-    @apply ds-skeleton h-24 w-full;
+    @apply animate-pulse rounded-[1rem] bg-slate-200/80 h-24 w-full;
   }
 
   .ds-skeleton-table {
@@ -137,11 +137,11 @@
   }
 
   .ds-skeleton-row {
-    @apply ds-skeleton h-12 w-full;
+    @apply animate-pulse rounded-[1rem] bg-slate-200/80 h-12 w-full;
   }
 
   .ds-empty {
-    @apply ds-card-glass flex flex-col items-center justify-center gap-3 p-8 text-center;
+    @apply rounded-[1.5rem] border border-white/60 bg-white/70 p-5 shadow-[0_20px_45px_rgba(37,99,235,0.12)] backdrop-blur-xl flex flex-col items-center justify-center gap-3 p-8 text-center;
   }
 
   .ds-toast {
